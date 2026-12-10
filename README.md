@@ -19,9 +19,9 @@ Billederne af laboratorieforsøg og havnekonstruktion under `assets/emner/` er f
 
 ## GEORG-plugins
 
-Forsiden indeholder beskrivelser, installationstrin og ZIP-downloads til GEORG Quiz (0.11.2) og GEORG_V2 (0.20.2). De originale pluginpakker ligger uændret i `downloads/plugins/`. Ved en opdatering udskiftes ZIP-filen, og versionsnummeret på forsiden opdateres. Installationsvejledningen linker til OpenAI's dokumentation; upload kræver de relevante kontorettigheder.
+Forsiden beskriver GEORG Quiz og linker direkte til [det udgivne plugin i ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b02b188400881919bc6877ade5acc6d?search=georg). Vejledningen forklarer, hvordan man åbner pluginet og starter en quiz. Forsiden tilbyder ikke længere ZIP-downloads eller GEORG_V2. De tidligere pluginpakker ligger fortsat i `downloads/plugins/`.
 
-Privatlivspolitik og brugsvilkår findes i `georg-quiz-privacy.html`, `georg-quiz-terms.html`, `georg-v2-privacy.html` og `georg-v2-terms.html`. GEORG Quiz bruger den leverede engelske ordlyd; GEORG_V2 er tilpasset tutorens funktioner. Begge er linket fra pluginsektionen og forsidens footer. Medtag de fire HTML-filer ved udgivelse. Datoen på siderne angiver seneste tekstændring.
+Privatlivspolitik og brugsvilkår for GEORG Quiz findes i `georg-quiz-privacy.html` og `georg-quiz-terms.html` og er linket fra pluginsektionen og forsidens footer. De tidligere GEORG_V2-politiksider bevares på deres eksisterende adresser. Medtag de fire HTML-filer ved udgivelse. Datoen på siderne angiver seneste tekstændring.
 
 ## Udgivelse med GitHub Pages
 
